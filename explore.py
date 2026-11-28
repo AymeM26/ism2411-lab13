@@ -12,3 +12,7 @@ print("\n--- Exercise 2: Filter by region---")
 south = df[df["region"] == "South"]
 print(len(south))
 print(south.head())
+
+print("\n--- Exercise 3: Top 5 by revenue---")
+top5 = df.sort_values("revenue", ascending=False).head(5)
+print(top5)
