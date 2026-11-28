@@ -26,3 +26,7 @@ print("\n--- Exercise 5: A new column---")
 df["per_unit"] = df["revenue"] / df["quantity"]
 print(df.head())
 print(df["per_unit"].mean())
+
+print("\n--- Exercise 6: Unique values---")
+print(df["region"].unique())
+print(df["region"].value_counts(dropna=False))
