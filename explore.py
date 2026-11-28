@@ -30,3 +30,7 @@ print(df["per_unit"].mean())
 print("\n--- Exercise 6: Unique values---")
 print(df["region"].unique())
 print(df["region"].value_counts(dropna=False))
+
+print("\n--- Exercise 7: Select Columns---")
+subset = df[["region", "product", "revenue"]]
+print(subset.shape)
