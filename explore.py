@@ -7,3 +7,8 @@ print(df.head())
 print("shape:", df.shape)
 print("columns:", df.columns.tolist())
 print(df.dtypes)
+
+print("\n--- Exercise 2: Filter by region---")
+south = df[df["region"] == "South"]
+print(len(south))
+print(south.head())
