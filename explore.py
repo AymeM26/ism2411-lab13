@@ -1,3 +1,19 @@
+# SELF-ASSESSMENT
+# 1. What does a boolean filter do? 
+# A boolean filter asks a yes or no question for every row.
+# For example "is the resion South?". Pandas gives gives us back a True of False for every row 
+# and only the rows that are true are kept
+
+# 2. df["revenue"] vs df[["revenue"]]
+# A singe bracket df["revenue"] returns as a one column of values with is a Series.
+# Double brackets df[["revenue"]] returns a DataFrame with one column with a list of names. 
+# This difference matters because when a later step expects a DataFrame like selecting selecting various columns, saving to CSV, or calling DataFrame methods.
+# But, a single list like a Series or column is for comparisons, filters, and math.
+
+# 3. Why pandas instead pf Excel? 
+# Pandas instead of Excel because everything is written as code. 
+# It is repeatable and I can return the same steps on a new file of something like 5 million rows in seconds. 
+# Bceuase of this, anyone can read the steps instead of going through the struggle of clicking by hand and hoping to remember what I did through everything. 
 
 import pandas as pd
 
