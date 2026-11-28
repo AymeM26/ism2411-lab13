@@ -21,3 +21,8 @@ print("\n--- Exercise 4: Two condition filter---")
 big_south = df[(df["region"] == "South") & (df["revenue"] > 1000)]
 print(len(big_south))
 print(big_south.head())
+
+print("\n--- Exercise 5: A new column---")
+df["per_unit"] = df["revenue"] / df["quantity"]
+print(df.head())
+print(df["per_unit"].mean())
