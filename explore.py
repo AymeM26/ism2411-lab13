@@ -18,6 +18,6 @@ top5 = df.sort_values("revenue", ascending=False).head(5)
 print(top5)
 
 print("\n--- Exercise 4: Two condition filter---")
-big_south = df[(df["region"] == "South") & (df["revenue"] > 100)]
+big_south = df[(df["region"] == "South") & (df["revenue"] > 1000)]
 print(len(big_south))
 print(big_south.head())
