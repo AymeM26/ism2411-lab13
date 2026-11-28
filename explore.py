@@ -34,3 +34,7 @@ print(df["region"].value_counts(dropna=False))
 print("\n--- Exercise 7: Select Columns---")
 subset = df[["region", "product", "revenue"]]
 print(subset.shape)
+
+print("\n--- Exercise 8: Save---")
+df.to_csv("data/explored.csv", index=False)
+print("Saved data/explored.csv")
